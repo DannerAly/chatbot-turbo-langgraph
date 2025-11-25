@@ -1,0 +1,9 @@
+.env
+gcp-credentials.json
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+env/

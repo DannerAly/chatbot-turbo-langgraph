@@ -1,0 +1,1503 @@
+2025-11-23 10:51:05 - agent.nodes - INFO - [nodes.py:43] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-23 10:51:05 - agent.nodes - INFO - [nodes.py:56] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-23 10:51:05 - agent.nodes - ERROR - [nodes.py:140] - Error inesperado en clasificación: ValueError - No content messages found. The Gemini API requires at least one non-system message (HumanMessage, AIMessage, etc.) in addition to any SystemMessage. Please include additional messages in your input.
+Traceback (most recent call last):
+  File "C:\Users\Usuario\Documents\CODE\DATEC\TURBO-Chatbot\shared\agents\lang-graph\agent\nodes.py", line 109, in classify_intention_node
+    response = llm.invoke([SystemMessage(content=classification_prompt)])
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\langchain_google_genai\chat_models.py", line 2119, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\langchain_core\language_models\chat_models.py", line 398, in invoke
+    self.generate_prompt(
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1117, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\langchain_core\language_models\chat_models.py", line 927, in generate
+    self._generate_with_cache(
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1221, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\langchain_google_genai\chat_models.py", line 2254, in _generate
+    request = self._prepare_request(
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\langchain_google_genai\chat_models.py", line 2538, in _prepare_request
+    raise ValueError(msg)
+ValueError: No content messages found. The Gemini API requires at least one non-system message (HumanMessage, AIMessage, etc.) in addition to any SystemMessage. Please include additional messages in your input.
+2025-11-23 10:51:05 - agent.nodes - WARNING - [nodes.py:149] - Usando clasificación fallback: SEARCH_PRODUCT
+2025-11-23 10:51:05 - agent.nodes - INFO - [nodes.py:160] - → Próximo paso: BÚSQUEDA de 'hola quisiera un cafecito'
+2025-11-23 10:51:05 - agent.nodes - INFO - [nodes.py:184] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-23 10:52:40 - agent.nodes - INFO - [nodes.py:43] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-23 10:52:40 - agent.nodes - INFO - [nodes.py:56] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-23 10:52:42 - agent.nodes - ERROR - [nodes.py:131] - Error al parsear JSON del LLM: Expecting value: line 1 column 1 (char 0)
+2025-11-23 10:52:42 - agent.nodes - WARNING - [nodes.py:141] - Usando clasificación fallback: SEARCH_PRODUCT
+2025-11-23 10:52:42 - agent.nodes - INFO - [nodes.py:164] - → Próximo paso: BÚSQUEDA de 'hola quiero hacer un pedido'
+2025-11-23 10:52:42 - agent.nodes - INFO - [nodes.py:188] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-23 10:59:16 - agent.nodes - INFO - [nodes.py:43] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-23 10:59:16 - agent.nodes - INFO - [nodes.py:56] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-23 10:59:17 - agent.nodes - INFO - [nodes.py:124] - Intención clasificada exitosamente: SEARCH_PRODUCT (confianza: high)
+2025-11-23 10:59:17 - agent.nodes - INFO - [nodes.py:167] - → Próximo paso: BÚSQUEDA de 'postres'
+2025-11-23 10:59:17 - agent.nodes - INFO - [nodes.py:191] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-23 11:00:13 - agent.nodes - INFO - [nodes.py:43] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-23 11:00:13 - agent.nodes - INFO - [nodes.py:56] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-23 11:00:15 - agent.nodes - INFO - [nodes.py:124] - Intención clasificada exitosamente: SELECT_PRODUCT (confianza: high)
+2025-11-23 11:00:15 - agent.nodes - INFO - [nodes.py:172] - → Próximo paso: SELECCIÓN de producto
+2025-11-23 11:00:15 - agent.nodes - INFO - [nodes.py:191] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-23 11:00:25 - agent.nodes - INFO - [nodes.py:43] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-23 11:00:25 - agent.nodes - INFO - [nodes.py:56] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-23 11:00:27 - agent.nodes - INFO - [nodes.py:124] - Intención clasificada exitosamente: CANCEL (confianza: high)
+2025-11-23 11:00:27 - agent.nodes - WARNING - [nodes.py:184] - → Operación CANCELADA - Limpiando carrito
+2025-11-23 11:00:27 - agent.nodes - INFO - [nodes.py:191] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-23 14:14:41 - agent.nodes.classify - INFO - [classify.py:45] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-23 14:14:41 - agent.nodes.classify - INFO - [classify.py:58] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-23 14:15:45 - agent.nodes.classify - ERROR - [classify.py:149] - Error inesperado en clasificación: ResourceExhausted - 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-exp
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-exp
+Please retry in 14.32656539s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash-exp"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash-exp"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 14
+}
+]
+Traceback (most recent call last):
+  File "C:\Users\Usuario\Documents\CODE\DATEC\LANGGRAPH-TURBO-Chatbot\agent\nodes\classify.py", line 109, in classify_intention_node
+    response = llm.invoke(messages)
+               ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\langchain_google_genai\chat_models.py", line 2119, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\langchain_core\language_models\chat_models.py", line 398, in invoke
+    self.generate_prompt(
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1117, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\langchain_core\language_models\chat_models.py", line 927, in generate
+    self._generate_with_cache(
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1221, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\langchain_google_genai\chat_models.py", line 2270, in _generate
+    response: GenerateContentResponse = _chat_with_retry(
+                                        ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\langchain_google_genai\chat_models.py", line 258, in _chat_with_retry
+    return _chat_with_retry(**params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\tenacity\__init__.py", line 338, in wrapped_f
+    return copy(f, *args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\tenacity\__init__.py", line 477, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\tenacity\__init__.py", line 378, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\tenacity\__init__.py", line 420, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\tenacity\__init__.py", line 187, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\tenacity\__init__.py", line 480, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\langchain_google_genai\chat_models.py", line 232, in _chat_with_retry
+    return generation_method(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\google\ai\generativelanguage_v1beta\services\generative_service\client.py", line 869, in generate_content
+    response = rpc(
+               ^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\google\api_core\gapic_v1\method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\google\api_core\retry\retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\google\api_core\retry\retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\google\api_core\retry\retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\google\api_core\retry\retry_unary.py", line 147, in retry_target
+    result = target()
+             ^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\google\api_core\timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\google\api_core\grpc_helpers.py", line 77, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-exp
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-exp
+Please retry in 14.32656539s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash-exp"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash-exp"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 14
+}
+]
+2025-11-23 14:15:45 - agent.nodes.classify - WARNING - [classify.py:158] - Usando clasificación fallback: SEARCH_PRODUCT
+2025-11-23 14:15:45 - agent.nodes.classify - INFO - [classify.py:169] - → Próximo paso: BÚSQUEDA de 'quiero el primero'
+2025-11-23 14:15:45 - agent.nodes.classify - INFO - [classify.py:193] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-23 14:16:05 - agent.nodes.classify - INFO - [classify.py:45] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-23 14:16:05 - agent.nodes.classify - INFO - [classify.py:58] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-23 14:16:07 - agent.nodes.classify - INFO - [classify.py:126] - Intención clasificada exitosamente: SELECT_PRODUCT (confianza: high)
+2025-11-23 14:16:07 - agent.nodes.classify - INFO - [classify.py:174] - → Próximo paso: SELECCIÓN de producto
+2025-11-23 14:16:07 - agent.nodes.classify - INFO - [classify.py:193] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-23 14:16:39 - agent.nodes.classify - INFO - [classify.py:45] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-23 14:16:39 - agent.nodes.classify - INFO - [classify.py:58] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-23 14:16:41 - agent.nodes.classify - INFO - [classify.py:126] - Intención clasificada exitosamente: SEARCH_PRODUCT (confianza: high)
+2025-11-23 14:16:41 - agent.nodes.classify - INFO - [classify.py:169] - → Próximo paso: BÚSQUEDA de 'cafecito'
+2025-11-23 14:16:41 - agent.nodes.classify - INFO - [classify.py:193] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-23 14:18:57 - agent.nodes.classify - INFO - [classify.py:45] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-23 14:18:57 - agent.nodes.classify - INFO - [classify.py:58] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-23 14:18:59 - agent.nodes.classify - INFO - [classify.py:126] - Intención clasificada exitosamente: SEARCH_PRODUCT (confianza: high)
+2025-11-23 14:18:59 - agent.nodes.classify - INFO - [classify.py:169] - → Próximo paso: BÚSQUEDA de 'cafecito'
+2025-11-23 14:18:59 - agent.nodes.classify - INFO - [classify.py:193] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-23 14:43:08 - agent.nodes.classify - INFO - [classify.py:45] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-23 14:43:08 - agent.nodes.classify - INFO - [classify.py:58] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-23 14:43:10 - agent.nodes.classify - INFO - [classify.py:126] - Intención clasificada exitosamente: SEARCH_PRODUCT (confianza: high)
+2025-11-23 14:43:10 - agent.nodes.classify - INFO - [classify.py:169] - → Próximo paso: BÚSQUEDA de 'cafecito'
+2025-11-23 14:43:10 - agent.nodes.classify - INFO - [classify.py:193] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-23 14:44:07 - agent.nodes.classify - INFO - [classify.py:45] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-23 14:44:07 - agent.nodes.classify - INFO - [classify.py:58] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-23 14:44:09 - agent.nodes.classify - INFO - [classify.py:126] - Intención clasificada exitosamente: SELECT_PRODUCT (confianza: high)
+2025-11-23 14:44:09 - agent.nodes.classify - INFO - [classify.py:174] - → Próximo paso: SELECCIÓN de producto
+2025-11-23 14:44:09 - agent.nodes.classify - INFO - [classify.py:193] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-23 15:30:35 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 15:30:35 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 15:30:35 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 15:30:35 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 15:55:01 - api.websockets.audio_chat - INFO - [audio_chat.py:40] - 🔌 WebSocket conectado: 3
+2025-11-23 15:55:01 - api.websockets.audio_chat - ERROR - [audio_chat.py:53] - ❌ Error inicializando servicios: Error inicializando Speech-to-Text: Archivo de credenciales no encontrado: gcp-credentials.json
+2025-11-23 15:55:09 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 15:55:14 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 15:55:14 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 15:55:14 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 15:55:14 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 15:55:24 - api.websockets.audio_chat - INFO - [audio_chat.py:40] - 🔌 WebSocket conectado: 3
+2025-11-23 15:55:24 - api.websockets.audio_chat - ERROR - [audio_chat.py:53] - ❌ Error inicializando servicios: Error inicializando Speech-to-Text: Archivo de credenciales no encontrado: gcp-credentials.json
+2025-11-23 15:55:57 - api.websockets.audio_chat - INFO - [audio_chat.py:40] - 🔌 WebSocket conectado: 3
+2025-11-23 15:55:57 - agent.graph - INFO - [graph.py:57] - 📊 Creando grafo del agente...
+2025-11-23 15:55:57 - agent.graph - INFO - [graph.py:89] - ✅ Grafo del agente creado exitosamente
+2025-11-23 15:55:57 - api.websockets.audio_chat - INFO - [audio_chat.py:50] - ✅ Servicios inicializados para sesión 3
+2025-11-23 16:01:09 - api.websockets.audio_chat - ERROR - [audio_chat.py:158] - ❌ Error en transcripción: No se pudo transcribir el audio
+2025-11-23 16:03:12 - api.websockets.audio_chat - INFO - [audio_chat.py:318] - 🔌 WebSocket desconectado: 3
+2025-11-23 16:03:12 - api.websockets.audio_chat - INFO - [audio_chat.py:40] - 🔌 WebSocket conectado: 3
+2025-11-23 16:03:12 - agent.graph - INFO - [graph.py:57] - 📊 Creando grafo del agente...
+2025-11-23 16:03:12 - agent.graph - INFO - [graph.py:89] - ✅ Grafo del agente creado exitosamente
+2025-11-23 16:03:12 - api.websockets.audio_chat - INFO - [audio_chat.py:50] - ✅ Servicios inicializados para sesión 3
+2025-11-23 16:03:40 - agent.nodes.classify - INFO - [classify.py:49] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-23 16:03:40 - agent.nodes.classify - INFO - [classify.py:62] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-23 16:03:42 - agent.nodes.classify - INFO - [classify.py:97] - Intención clasificada exitosamente: SEARCH_PRODUCT (confianza: high)
+2025-11-23 16:03:42 - agent.nodes.classify - INFO - [classify.py:140] - → Próximo paso: BÚSQUEDA de 'café'
+2025-11-23 16:03:42 - agent.nodes.classify - INFO - [classify.py:164] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-23 16:03:42 - api.websockets.audio_chat - INFO - [audio_chat.py:240] - ✅ Respuesta enviada para sesión 3
+2025-11-23 16:20:31 - api.websockets.audio_chat - INFO - [audio_chat.py:318] - 🔌 WebSocket desconectado: 3
+2025-11-23 16:20:31 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 16:20:36 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 16:20:36 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 16:20:36 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 16:20:36 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 16:20:36 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 16:20:41 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 16:20:41 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 16:20:41 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 16:20:41 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 16:20:47 - api.websockets.audio_chat - INFO - [audio_chat.py:31] - 🔌 WebSocket conectado: 3
+2025-11-23 16:20:47 - agent.graph - INFO - [graph.py:57] - 📊 Creando grafo del agente...
+2025-11-23 16:20:47 - agent.graph - INFO - [graph.py:89] - ✅ Grafo del agente creado exitosamente
+2025-11-23 16:20:47 - api.websockets.audio_chat - INFO - [audio_chat.py:41] - ✅ Servicios inicializados para sesión 3
+2025-11-23 16:21:07 - api.websockets.audio_chat - INFO - [audio_chat.py:309] - 🔌 WebSocket desconectado: 3
+2025-11-23 16:21:07 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 16:21:12 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 16:21:12 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 16:21:12 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 16:21:12 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 16:30:33 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 16:30:38 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 16:30:38 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 16:30:38 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 16:30:38 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 16:30:45 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 16:30:49 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 16:30:49 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 16:30:49 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 16:30:49 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 16:30:49 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 16:30:53 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 16:30:53 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 16:30:53 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 16:30:53 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 16:30:54 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 16:30:58 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 16:30:58 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 16:30:58 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 16:30:58 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 16:55:31 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 16:55:35 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 16:55:35 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 16:55:35 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 16:55:35 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 17:28:26 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 17:28:30 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 17:28:30 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 17:28:30 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 17:28:30 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 17:28:46 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 17:28:50 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 17:28:50 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 17:28:50 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 17:28:50 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 17:47:07 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 17:47:12 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 17:47:12 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 17:47:12 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 17:47:12 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 17:47:12 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 17:47:17 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 17:47:17 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 17:47:17 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 17:47:17 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 17:47:36 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 17:47:41 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 17:47:41 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 17:47:41 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 17:47:41 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 17:50:53 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 17:56:45 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 17:56:45 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 17:56:45 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 17:56:45 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 17:56:45 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 17:56:50 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 17:56:50 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 17:56:50 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 17:56:50 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 17:57:12 - api.websockets.audio_chat - INFO - [audio_chat.py:31] - 🔌 WebSocket conectado: 3
+2025-11-23 17:57:12 - agent.graph - INFO - [graph.py:60] - 📊 Creando grafo del agente...
+2025-11-23 17:57:12 - agent.graph - INFO - [graph.py:91] - ✅ Grafo del agente creado exitosamente
+2025-11-23 17:57:12 - api.websockets.audio_chat - INFO - [audio_chat.py:41] - ✅ Servicios inicializados para sesión 3
+2025-11-23 17:57:27 - agent.nodes.classify - INFO - [classify.py:49] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-23 17:57:27 - agent.nodes.classify - INFO - [classify.py:62] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-23 17:57:29 - agent.nodes.classify - INFO - [classify.py:97] - Intención clasificada exitosamente: SEARCH_PRODUCT (confianza: high)
+2025-11-23 17:57:29 - agent.nodes.classify - INFO - [classify.py:140] - → Próximo paso: BÚSQUEDA de 'pizza'
+2025-11-23 17:57:29 - agent.nodes.classify - INFO - [classify.py:164] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-23 17:57:29 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-23 17:57:29 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'pizza'
+2025-11-23 17:57:35 - agent.nodes.search - WARNING - [search.py:36] - No se encontraron productos para: 'pizza'
+2025-11-23 17:57:35 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-23 17:57:37 - api.websockets.audio_chat - INFO - [audio_chat.py:231] - ✅ Respuesta enviada para sesión 3
+2025-11-23 17:59:04 - api.websockets.audio_chat - INFO - [audio_chat.py:309] - 🔌 WebSocket desconectado: 3
+2025-11-23 17:59:04 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 17:59:09 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 17:59:09 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 17:59:09 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 17:59:09 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 17:59:09 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 17:59:13 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 17:59:13 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 17:59:13 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 17:59:13 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 17:59:13 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 17:59:16 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 17:59:16 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 17:59:16 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 17:59:16 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 17:59:16 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 17:59:22 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 17:59:22 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 17:59:22 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 17:59:22 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 17:59:29 - api.websockets.audio_chat - INFO - [audio_chat.py:31] - 🔌 WebSocket conectado: 3
+2025-11-23 17:59:29 - agent.graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-23 17:59:29 - agent.graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-23 17:59:29 - api.websockets.audio_chat - INFO - [audio_chat.py:41] - ✅ Servicios inicializados para sesión 3
+2025-11-23 17:59:39 - agent.nodes.classify - INFO - [classify.py:49] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-23 17:59:39 - agent.nodes.classify - INFO - [classify.py:62] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-23 17:59:41 - agent.nodes.classify - INFO - [classify.py:97] - Intención clasificada exitosamente: SEARCH_PRODUCT (confianza: high)
+2025-11-23 17:59:41 - agent.nodes.classify - INFO - [classify.py:140] - → Próximo paso: BÚSQUEDA de 'pizza'
+2025-11-23 17:59:41 - agent.nodes.classify - INFO - [classify.py:164] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-23 17:59:41 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-23 17:59:41 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'pizza'
+2025-11-23 17:59:47 - agent.nodes.search - WARNING - [search.py:36] - No se encontraron productos para: 'pizza'
+2025-11-23 17:59:47 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-23 17:59:49 - api.websockets.audio_chat - INFO - [audio_chat.py:231] - ✅ Respuesta enviada para sesión 3
+2025-11-23 18:01:52 - api.websockets.audio_chat - INFO - [audio_chat.py:309] - 🔌 WebSocket desconectado: 3
+2025-11-23 18:01:53 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 18:01:57 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 18:01:57 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 18:01:57 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 18:01:57 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 18:02:08 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 18:02:12 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 18:02:12 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 18:02:12 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 18:02:12 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 18:02:12 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-23 18:02:17 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-23 18:02:17 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-23 18:02:17 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-23 18:02:17 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-23 18:02:22 - api.websockets.audio_chat - INFO - [audio_chat.py:31] - 🔌 WebSocket conectado: 3
+2025-11-23 18:02:22 - agent.graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-23 18:02:22 - agent.graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-23 18:02:22 - api.websockets.audio_chat - INFO - [audio_chat.py:41] - ✅ Servicios inicializados para sesión 3
+2025-11-23 18:02:30 - agent.nodes.classify - INFO - [classify.py:49] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-23 18:02:30 - agent.nodes.classify - INFO - [classify.py:62] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-23 18:02:32 - agent.nodes.classify - INFO - [classify.py:97] - Intención clasificada exitosamente: SEARCH_PRODUCT (confianza: high)
+2025-11-23 18:02:32 - agent.nodes.classify - INFO - [classify.py:140] - → Próximo paso: BÚSQUEDA de 'pizza'
+2025-11-23 18:02:32 - agent.nodes.classify - INFO - [classify.py:164] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-23 18:02:32 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-23 18:02:32 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'pizza'
+2025-11-23 18:02:37 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 5 productos
+2025-11-23 18:02:37 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-23 18:02:41 - api.websockets.audio_chat - INFO - [audio_chat.py:231] - ✅ Respuesta enviada para sesión 3
+2025-11-24 08:20:53 - api.websockets.audio_chat - INFO - [audio_chat.py:309] - 🔌 WebSocket desconectado: 3
+2025-11-24 09:23:15 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-24 09:23:21 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-24 09:23:21 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-24 09:23:21 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-24 09:23:21 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-24 09:23:58 - api.websockets.audio_chat - INFO - [audio_chat.py:31] - 🔌 WebSocket conectado: 1
+2025-11-24 09:23:59 - agent.graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 09:23:59 - agent.graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 09:23:59 - api.websockets.audio_chat - INFO - [audio_chat.py:41] - ✅ Servicios inicializados para sesión 1
+2025-11-24 09:25:21 - agent.nodes.classify - INFO - [classify.py:49] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 09:25:21 - agent.nodes.classify - INFO - [classify.py:62] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-24 09:25:23 - agent.nodes.classify - INFO - [classify.py:97] - Intención clasificada exitosamente: SEARCH_PRODUCT (confianza: high)
+2025-11-24 09:25:23 - agent.nodes.classify - INFO - [classify.py:140] - → Próximo paso: BÚSQUEDA de 'pizza'
+2025-11-24 09:25:23 - agent.nodes.classify - INFO - [classify.py:164] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-24 09:25:23 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 09:25:23 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'pizza'
+2025-11-24 09:25:28 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 5 productos
+2025-11-24 09:25:28 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 09:25:30 - api.websockets.audio_chat - INFO - [audio_chat.py:231] - ✅ Respuesta enviada para sesión 1
+2025-11-24 09:35:26 - api.websockets.audio_chat - INFO - [audio_chat.py:309] - 🔌 WebSocket desconectado: 1
+2025-11-24 09:35:26 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-24 09:35:31 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-24 09:35:31 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-24 09:35:31 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-24 09:35:31 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-24 09:38:10 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-24 09:54:53 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 09:54:53 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 09:55:45 - agent.nodes.classify - INFO - [classify.py:49] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 09:55:45 - agent.nodes.classify - INFO - [classify.py:62] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-24 09:55:47 - agent.nodes.classify - INFO - [classify.py:97] - Intención clasificada exitosamente: SEARCH_PRODUCT (confianza: high)
+2025-11-24 09:55:47 - agent.nodes.classify - INFO - [classify.py:140] - → Próximo paso: BÚSQUEDA de 'café'
+2025-11-24 09:55:47 - agent.nodes.classify - INFO - [classify.py:164] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-24 09:55:47 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 09:55:47 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'café'
+2025-11-24 09:55:52 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 5 productos
+2025-11-24 09:55:52 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 09:56:35 - agent.nodes.classify - INFO - [classify.py:49] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 09:56:35 - agent.nodes.classify - INFO - [classify.py:62] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-24 09:56:36 - agent.nodes.classify - INFO - [classify.py:97] - Intención clasificada exitosamente: SEARCH_PRODUCT (confianza: high)
+2025-11-24 09:56:36 - agent.nodes.classify - INFO - [classify.py:140] - → Próximo paso: BÚSQUEDA de 'cafecito'
+2025-11-24 09:56:36 - agent.nodes.classify - INFO - [classify.py:164] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-24 09:56:36 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 09:56:36 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'cafecito'
+2025-11-24 09:56:42 - agent.nodes.search - WARNING - [search.py:36] - No se encontraron productos para: 'cafecito'
+2025-11-24 09:56:42 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 09:57:43 - agent.nodes.classify - INFO - [classify.py:49] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 09:57:43 - agent.nodes.classify - INFO - [classify.py:62] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-24 09:57:44 - agent.nodes.classify - INFO - [classify.py:97] - Intención clasificada exitosamente: SEARCH_PRODUCT (confianza: high)
+2025-11-24 09:57:44 - agent.nodes.classify - INFO - [classify.py:140] - → Próximo paso: BÚSQUEDA de 'panini'
+2025-11-24 09:57:44 - agent.nodes.classify - INFO - [classify.py:164] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-24 09:57:44 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 09:57:44 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'panini'
+2025-11-24 09:57:50 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 5 productos
+2025-11-24 09:57:50 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 10:17:59 - agent.nodes.classify - INFO - [classify.py:49] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 10:17:59 - agent.nodes.classify - INFO - [classify.py:62] - Contexto - Carrito: 0 items | Productos encontrados: 5 | Paso: selecting
+2025-11-24 10:18:01 - agent.nodes.classify - INFO - [classify.py:97] - Intención clasificada exitosamente: SEARCH_PRODUCT (confianza: high)
+2025-11-24 10:18:01 - agent.nodes.classify - INFO - [classify.py:140] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 10:18:01 - agent.nodes.classify - INFO - [classify.py:164] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-24 10:18:01 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 10:18:01 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 10:18:07 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 10:18:07 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 12:47:15 - agent.graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 12:47:15 - agent.graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 12:47:15 - main - INFO - [main.py:40] - 🚀 Iniciando LangGraph Delivery Agent...
+2025-11-24 12:47:15 - main - INFO - [main.py:41] - 📍 Entorno: PRODUCTION
+2025-11-24 12:47:15 - main - INFO - [main.py:42] - 🤖 Modelo LLM: gemini-2.0-flash
+2025-11-24 12:47:15 - main - INFO - [main.py:43] - 🌐 CORS Origins: ['http://localhost:3000', 'http://localhost:5173']
+2025-11-24 12:47:16 - api.websockets.audio_chat - INFO - [audio_chat.py:31] - 🔌 WebSocket conectado: 1
+2025-11-24 12:47:16 - agent.graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 12:47:16 - agent.graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 12:47:16 - api.websockets.audio_chat - INFO - [audio_chat.py:41] - ✅ Servicios inicializados para sesión 1
+2025-11-24 12:47:31 - agent.nodes.classify - INFO - [classify.py:49] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 12:47:31 - agent.nodes.classify - INFO - [classify.py:62] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-24 12:47:33 - agent.nodes.classify - INFO - [classify.py:97] - Intención clasificada exitosamente: SEARCH_PRODUCT (confianza: high)
+2025-11-24 12:47:33 - agent.nodes.classify - INFO - [classify.py:140] - → Próximo paso: BÚSQUEDA de 'pizza'
+2025-11-24 12:47:33 - agent.nodes.classify - INFO - [classify.py:164] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-24 12:47:33 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 12:47:33 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'pizza'
+2025-11-24 12:47:39 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 5 productos
+2025-11-24 12:47:39 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 12:47:41 - api.websockets.audio_chat - INFO - [audio_chat.py:231] - ✅ Respuesta enviada para sesión 1
+2025-11-24 13:03:06 - api.websockets.audio_chat - INFO - [audio_chat.py:309] - 🔌 WebSocket desconectado: 1
+2025-11-24 13:03:06 - main - INFO - [main.py:49] - 🛑 Cerrando LangGraph Delivery Agent...
+2025-11-24 14:39:35 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 14:39:35 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 14:39:46 - agent.nodes.classify - INFO - [classify.py:49] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 14:39:46 - agent.nodes.classify - INFO - [classify.py:62] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-24 14:39:48 - agent.nodes.classify - INFO - [classify.py:97] - Intención clasificada exitosamente: SEARCH_PRODUCT (confianza: low)
+2025-11-24 14:39:48 - agent.nodes.classify - INFO - [classify.py:140] - → Próximo paso: BÚSQUEDA de 'Hola'
+2025-11-24 14:39:48 - agent.nodes.classify - INFO - [classify.py:164] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-24 14:39:48 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 14:39:48 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'Hola'
+2025-11-24 14:39:54 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 5 productos
+2025-11-24 14:39:54 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 14:40:05 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 14:40:05 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 14:40:13 - agent.nodes.classify - INFO - [classify.py:49] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 14:40:13 - agent.nodes.classify - INFO - [classify.py:62] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-24 14:40:15 - agent.nodes.classify - INFO - [classify.py:97] - Intención clasificada exitosamente: SEARCH_PRODUCT (confianza: low)
+2025-11-24 14:40:15 - agent.nodes.classify - INFO - [classify.py:140] - → Próximo paso: BÚSQUEDA de 'Hola'
+2025-11-24 14:40:15 - agent.nodes.classify - INFO - [classify.py:164] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-24 14:40:15 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 14:40:15 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'Hola'
+2025-11-24 14:40:21 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 5 productos
+2025-11-24 14:40:21 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 15:32:49 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 15:32:49 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 15:37:48 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 15:37:48 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 15:37:57 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 15:37:57 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 15:38:03 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 15:38:03 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 15:38:20 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 15:38:20 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 15:39:29 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 15:39:29 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 17:01:47 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 17:01:47 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 17:02:13 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 17:02:13 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 17:02:18 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 17:02:18 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 17:42:11 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 17:42:11 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 17:50:14 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 17:50:14 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 17:51:34 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 17:51:34 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 17:59:18 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 17:59:18 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 18:00:14 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 18:00:14 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 18:01:12 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 18:01:12 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 18:09:01 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 18:09:01 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 18:09:51 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 18:09:51 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 18:10:22 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 18:10:22 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 18:20:20 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 18:20:20 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 18:31:22 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 18:31:22 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 18:31:47 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 18:31:47 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 18:32:50 - agent.nodes.classify - INFO - [classify.py:49] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 18:32:50 - agent.nodes.classify - INFO - [classify.py:62] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-24 18:32:52 - agent.nodes.classify - INFO - [classify.py:97] - Intención clasificada exitosamente: SEARCH_PRODUCT (confianza: high)
+2025-11-24 18:32:52 - agent.nodes.classify - INFO - [classify.py:140] - → Próximo paso: BÚSQUEDA de 'latter'
+2025-11-24 18:32:52 - agent.nodes.classify - INFO - [classify.py:164] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-24 18:32:52 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 18:32:52 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'latter'
+2025-11-24 18:32:58 - agent.nodes.search - WARNING - [search.py:36] - No se encontraron productos para: 'latter'
+2025-11-24 18:32:58 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 18:35:59 - agent.nodes.classify - INFO - [classify.py:49] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 18:35:59 - agent.nodes.classify - INFO - [classify.py:62] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-24 18:35:59 - agent.nodes.classify - INFO - [classify.py:97] - Intención clasificada exitosamente: SEARCH_PRODUCT (confianza: high)
+2025-11-24 18:35:59 - agent.nodes.classify - INFO - [classify.py:140] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 18:35:59 - agent.nodes.classify - INFO - [classify.py:164] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-24 18:35:59 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 18:35:59 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 18:36:05 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 18:36:05 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 18:36:24 - agent.nodes.classify - INFO - [classify.py:49] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 18:36:24 - agent.nodes.classify - INFO - [classify.py:62] - Contexto - Carrito: 0 items | Productos encontrados: 1 | Paso: selecting
+2025-11-24 18:36:25 - agent.nodes.classify - INFO - [classify.py:97] - Intención clasificada exitosamente: SELECT_PRODUCT (confianza: high)
+2025-11-24 18:36:25 - agent.nodes.classify - INFO - [classify.py:145] - → Próximo paso: SELECCIÓN de producto
+2025-11-24 18:36:25 - agent.nodes.classify - INFO - [classify.py:164] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-24 18:39:10 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 18:39:10 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 18:39:36 - agent.nodes.classify - INFO - [classify.py:49] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 18:39:36 - agent.nodes.classify - INFO - [classify.py:62] - Contexto - Carrito: 0 items | Productos encontrados: 0 | Paso: idle
+2025-11-24 18:39:38 - agent.nodes.classify - INFO - [classify.py:97] - Intención clasificada exitosamente: SELECT_PRODUCT (confianza: high)
+2025-11-24 18:39:38 - agent.nodes.classify - INFO - [classify.py:145] - → Próximo paso: SELECCIÓN de producto
+2025-11-24 18:39:38 - agent.nodes.classify - INFO - [classify.py:164] - === CLASIFICACIÓN DE INTENCIÓN COMPLETADA ===
+
+2025-11-24 18:43:06 - __agent__graph - INFO - [graph.py:60] - Creando grafo del agente...
+2025-11-24 18:43:06 - __agent__graph - INFO - [graph.py:91] - Grafo del agente creado exitosamente
+2025-11-24 18:43:29 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 18:43:29 - agent.nodes.classify - INFO - [classify.py:56] - Contexto - Productos encontrados: 1 | Paso: selecting
+2025-11-24 18:43:31 - agent.nodes.classify - INFO - [classify.py:91] - Intención clasificada: SELECT_PRODUCT (confianza: medium)
+2025-11-24 18:43:32 - agent.nodes.classify - INFO - [classify.py:126] - → Próximo paso: SELECCIÓN de producto
+2025-11-24 18:43:32 - agent.nodes.classify - INFO - [classify.py:148] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 18:44:52 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 18:44:52 - agent.nodes.classify - INFO - [classify.py:56] - Contexto - Productos encontrados: 1 | Paso: selecting
+2025-11-24 18:44:53 - agent.nodes.classify - INFO - [classify.py:91] - Intención clasificada: SELECT_PRODUCT (confianza: high)
+2025-11-24 18:44:53 - agent.nodes.classify - INFO - [classify.py:126] - → Próximo paso: SELECCIÓN de producto
+2025-11-24 18:44:53 - agent.nodes.classify - INFO - [classify.py:148] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:00:46 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:00:46 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:02:23 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:02:23 - agent.nodes.classify - INFO - [classify.py:56] - Contexto - Productos encontrados: 0 | Paso: idle
+2025-11-24 20:02:25 - agent.nodes.classify - INFO - [classify.py:91] - Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:02:25 - agent.nodes.classify - INFO - [classify.py:114] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:02:25 - agent.nodes.classify - INFO - [classify.py:148] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:02:25 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:02:25 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:02:31 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:02:31 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:02:31 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:02:31 - agent.nodes.classify - INFO - [classify.py:56] - Contexto - Productos encontrados: 1 | Paso: selecting
+2025-11-24 20:02:32 - agent.nodes.classify - INFO - [classify.py:91] - Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:02:32 - agent.nodes.classify - INFO - [classify.py:114] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:02:32 - agent.nodes.classify - INFO - [classify.py:148] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:02:32 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:02:32 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:02:37 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:02:37 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:02:37 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:02:37 - agent.nodes.classify - INFO - [classify.py:56] - Contexto - Productos encontrados: 1 | Paso: selecting
+2025-11-24 20:02:39 - agent.nodes.classify - INFO - [classify.py:91] - Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:02:39 - agent.nodes.classify - INFO - [classify.py:114] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:02:39 - agent.nodes.classify - INFO - [classify.py:148] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:02:39 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:02:39 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:02:44 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:02:44 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:02:44 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:02:44 - agent.nodes.classify - INFO - [classify.py:56] - Contexto - Productos encontrados: 1 | Paso: selecting
+2025-11-24 20:02:45 - agent.nodes.classify - INFO - [classify.py:91] - Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:02:45 - agent.nodes.classify - INFO - [classify.py:114] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:02:45 - agent.nodes.classify - INFO - [classify.py:148] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:02:45 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:02:45 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:02:51 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:02:51 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:03:47 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:03:47 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:04:03 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:04:03 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:04:09 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:04:09 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:04:15 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:04:15 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:04:37 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:04:37 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:04:51 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:04:51 - agent.nodes.classify - INFO - [classify.py:56] - Contexto - Productos encontrados: 0 | Paso: idle
+2025-11-24 20:04:53 - agent.nodes.classify - INFO - [classify.py:91] - Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:04:53 - agent.nodes.classify - INFO - [classify.py:114] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:04:53 - agent.nodes.classify - INFO - [classify.py:148] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:04:53 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:04:53 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:04:59 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:04:59 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:04:59 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:04:59 - agent.nodes.classify - INFO - [classify.py:56] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 20:05:00 - agent.nodes.classify - INFO - [classify.py:91] - Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:05:00 - agent.nodes.classify - INFO - [classify.py:114] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:05:00 - agent.nodes.classify - INFO - [classify.py:148] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:05:00 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:05:00 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:05:05 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:05:05 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:05:05 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:05:05 - agent.nodes.classify - INFO - [classify.py:56] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 20:05:07 - agent.nodes.classify - INFO - [classify.py:91] - Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:05:07 - agent.nodes.classify - INFO - [classify.py:114] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:05:07 - agent.nodes.classify - INFO - [classify.py:148] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:05:07 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:05:07 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:05:12 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:05:12 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:06:06 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:06:06 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:06:17 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:06:18 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:06:39 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:06:39 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:06:49 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:06:49 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:07:04 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:07:04 - agent.nodes.classify - INFO - [classify.py:56] - Contexto - Productos encontrados: 0 | Paso: idle
+2025-11-24 20:07:06 - agent.nodes.classify - INFO - [classify.py:91] - Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:07:06 - agent.nodes.classify - INFO - [classify.py:114] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:07:06 - agent.nodes.classify - INFO - [classify.py:148] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:07:06 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:07:06 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:07:11 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:07:11 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:07:11 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:07:11 - agent.nodes.classify - INFO - [classify.py:56] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 20:07:12 - agent.nodes.classify - ERROR - [classify.py:97] - Error en clasificación: 2 validation errors for IntentionClassification
+intention
+  Input should be 'SEARCH_PRODUCT', 'SELECT_PRODUCT', 'CONFIRM_ORDER', 'CANCEL', 'ASK_INFO', 'ADD_TO_CART' or 'MODIFY_CART' [type=enum, input_value='IDLE', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/enum
+extractedData
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+Traceback (most recent call last):
+  File "C:\Users\Usuario\Documents\CODE\DATEC\LANGGRAPH-TURBO-Chatbot\agent\nodes\classify.py", line 89, in classify_intention_node
+    classification = IntentionClassification(**classification_dict)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\anaconda3\envs\datec5\Lib\site-packages\pydantic\main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pydantic_core._pydantic_core.ValidationError: 2 validation errors for IntentionClassification
+intention
+  Input should be 'SEARCH_PRODUCT', 'SELECT_PRODUCT', 'CONFIRM_ORDER', 'CANCEL', 'ASK_INFO', 'ADD_TO_CART' or 'MODIFY_CART' [type=enum, input_value='IDLE', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/enum
+extractedData
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+2025-11-24 20:07:12 - agent.nodes.classify - INFO - [classify.py:114] - → Próximo paso: BÚSQUEDA de 'Encontré 1 opciones de fresa condensada:
+
+1. 1/4 Solar + 1 Fresa Condensada - $49.00
+   1/4 Pierna de Pollo el Solar, acompañado de 1 Fresa con Crema Condensada MULTICO...
+
+¿Cuál te interesa? Puedes decir el número o el nombre.'
+2025-11-24 20:07:12 - agent.nodes.classify - INFO - [classify.py:148] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:07:12 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:07:12 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'Encontré 1 opciones de fresa condensada:
+
+1. 1/4 Solar + 1 Fresa Condensada - $49.00
+   1/4 Pierna de Pollo el Solar, acompañado de 1 Fresa con Crema Condensada MULTICO...
+
+¿Cuál te interesa? Puedes decir el número o el nombre.'
+2025-11-24 20:07:18 - agent.nodes.search - WARNING - [search.py:36] - No se encontraron productos para: 'Encontré 1 opciones de fresa condensada:
+
+1. 1/4 Solar + 1 Fresa Condensada - $49.00
+   1/4 Pierna de Pollo el Solar, acompañado de 1 Fresa con Crema Condensada MULTICO...
+
+¿Cuál te interesa? Puedes decir el número o el nombre.'
+2025-11-24 20:07:18 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:07:18 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:07:18 - agent.nodes.classify - INFO - [classify.py:56] - Contexto - Productos encontrados: 0 | Paso: idle
+2025-11-24 20:07:19 - agent.nodes.classify - INFO - [classify.py:91] - Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:07:19 - agent.nodes.classify - INFO - [classify.py:114] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:07:19 - agent.nodes.classify - INFO - [classify.py:148] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:07:19 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:07:19 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:07:24 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:07:24 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:09:25 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:09:25 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:10:27 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:10:27 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:10:46 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:10:46 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:11:14 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:11:14 - agent.nodes.classify - INFO - [classify.py:56] - Contexto - Productos encontrados: 0 | Paso: idle
+2025-11-24 20:11:16 - agent.nodes.classify - INFO - [classify.py:91] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:11:16 - agent.nodes.classify - INFO - [classify.py:95] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 20:11:16 - agent.nodes.classify - INFO - [classify.py:96] - 💭 Razonamiento: El usuario está pidiendo 'fresa condensada' y no hay productos mostrados, por lo tanto, es una búsqueda de producto.
+2025-11-24 20:11:16 - agent.nodes.classify - INFO - [classify.py:116] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:11:16 - agent.nodes.classify - INFO - [classify.py:150] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:11:16 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:11:16 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:11:22 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:11:22 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:11:22 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:11:22 - agent.nodes.classify - INFO - [classify.py:56] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 20:11:23 - agent.nodes.classify - INFO - [classify.py:91] - ✅ Intención clasificada: SELECT_PRODUCT (confianza: high)
+2025-11-24 20:11:23 - agent.nodes.classify - INFO - [classify.py:95] - 📝 Datos extraídos: 'El usuario debe seleccionar una de las opciones mostradas.'
+2025-11-24 20:11:23 - agent.nodes.classify - INFO - [classify.py:96] - 💭 Razonamiento: El contexto indica que hay productos mostrados (products_count > 0) y el mensaje del usuario invita a seleccionar una de las opciones presentadas.
+2025-11-24 20:11:23 - agent.nodes.classify - INFO - [classify.py:128] - → Próximo paso: SELECCIÓN de producto
+2025-11-24 20:11:23 - agent.nodes.classify - INFO - [classify.py:150] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:11:23 - agent.nodes.select - INFO - [select.py:14] - === INICIANDO SELECCIÓN DE PRODUCTO ===
+2025-11-24 20:11:23 - agent.nodes.select - INFO - [select.py:71] - Producto seleccionado: 1/4 Solar + 1 Fresa Condensada (ID: 112306043)
+2025-11-24 20:11:23 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:11:23 - agent.nodes.classify - INFO - [classify.py:56] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 20:11:24 - agent.nodes.classify - INFO - [classify.py:91] - ✅ Intención clasificada: CONFIRM_ORDER (confianza: high)
+2025-11-24 20:11:24 - agent.nodes.classify - INFO - [classify.py:95] - 📝 Datos extraídos: 'Confirmación del pedido de 1/4 Solar + 1 Fresa Condensada por Bs. 49.0'
+2025-11-24 20:11:24 - agent.nodes.classify - INFO - [classify.py:96] - 💭 Razonamiento: El usuario está confirmando el pedido después de ver el resumen del mismo.
+2025-11-24 20:11:24 - agent.nodes.classify - INFO - [classify.py:140] - → Próximo paso: CONFIRMACIÓN de pedido
+2025-11-24 20:11:24 - agent.nodes.classify - INFO - [classify.py:150] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:11:24 - agent.nodes.confirm - INFO - [confirm.py:12] - === INICIANDO CONFIRMACIÓN DE PEDIDO ===
+2025-11-24 20:11:24 - agent.nodes.confirm - INFO - [confirm.py:27] - Producto a ordenar: ID=112306043, Precio=49.0, Cantidad=1
+2025-11-24 20:11:26 - agent.nodes.confirm - INFO - [confirm.py:49] - Costos calculados - Subtotal: 49.0, Envío: 6.0, Total: 55.0
+2025-11-24 20:11:26 - agent.nodes.confirm - ERROR - [confirm.py:92] - Error de API: Error inesperado creando orden: 3 validation errors for CreateOrderRequest
+vendor_id
+  Field required [type=missing, input_value={'amount': 55.0, 'deliver...T00:11:26.159119+00:00'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+access_token
+  Field required [type=missing, input_value={'amount': 55.0, 'deliver...T00:11:26.159119+00:00'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+user_id
+  Field required [type=missing, input_value={'amount': 55.0, 'deliver...T00:11:26.159119+00:00'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+2025-11-24 20:14:43 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:14:43 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:17:32 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:17:32 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:17:54 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:17:54 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:18:12 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:18:12 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:19:27 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:19:27 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:19:34 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:19:34 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:19:49 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:19:49 - agent.nodes.classify - INFO - [classify.py:65] - Contexto - Productos encontrados: 0 | Paso: idle
+2025-11-24 20:19:51 - agent.nodes.classify - INFO - [classify.py:100] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:19:51 - agent.nodes.classify - INFO - [classify.py:104] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 20:19:51 - agent.nodes.classify - INFO - [classify.py:105] - 💭 Razonamiento: El usuario está pidiendo un producto específico ('fresa condensada') y no hay productos mostrados actualmente, por lo que es una búsqueda.
+2025-11-24 20:19:51 - agent.nodes.classify - INFO - [classify.py:125] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:19:51 - agent.nodes.classify - INFO - [classify.py:159] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:19:51 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:19:51 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:19:56 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:19:56 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:19:56 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:19:56 - agent.nodes.classify - INFO - [classify.py:65] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 20:19:57 - agent.nodes.classify - INFO - [classify.py:100] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:19:57 - agent.nodes.classify - INFO - [classify.py:104] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 20:19:57 - agent.nodes.classify - INFO - [classify.py:105] - 💭 Razonamiento: A pesar de que hay productos mostrados, el usuario está pidiendo un producto nuevo ('fresa condensada'), lo que indica una nueva búsqueda.
+2025-11-24 20:19:57 - agent.nodes.classify - INFO - [classify.py:125] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:19:57 - agent.nodes.classify - INFO - [classify.py:159] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:19:57 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:19:57 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:20:03 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:20:03 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:20:03 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:20:03 - agent.nodes.classify - INFO - [classify.py:65] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 20:20:04 - agent.nodes.classify - INFO - [classify.py:100] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:20:04 - agent.nodes.classify - INFO - [classify.py:104] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 20:20:04 - agent.nodes.classify - INFO - [classify.py:105] - 💭 Razonamiento: A pesar de que hay productos mostrados, el usuario está pidiendo un producto diferente, lo que indica una nueva búsqueda.
+2025-11-24 20:20:04 - agent.nodes.classify - INFO - [classify.py:125] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:20:04 - agent.nodes.classify - INFO - [classify.py:159] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:20:04 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:20:04 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:20:09 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:20:09 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:21:23 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:21:23 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:22:09 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:22:09 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: 'Hola quiero una fresa condensada'
+2025-11-24 20:22:09 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: searching
+2025-11-24 20:22:11 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:22:11 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 20:22:11 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario está buscando un producto diferente al que ya se le mostró, por lo tanto, es una nueva búsqueda.
+2025-11-24 20:22:11 - agent.nodes.classify - INFO - [classify.py:132] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:22:11 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:22:11 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:22:11 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:22:17 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:22:17 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:22:17 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:22:17 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: 'Hola quiero una fresa condensada'
+2025-11-24 20:22:17 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 20:22:18 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:22:18 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 20:22:18 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: Aunque hay productos mostrados, el usuario pide un producto diferente, indicando una nueva búsqueda.
+2025-11-24 20:22:18 - agent.nodes.classify - INFO - [classify.py:132] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:22:18 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:22:18 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:22:18 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:22:24 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:22:24 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:22:37 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:22:37 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'quiero una fresa condensada\n'}]'
+2025-11-24 20:22:37 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: searching
+2025-11-24 20:22:38 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:22:38 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 20:22:38 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: Aunque hay productos mostrados, el usuario está pidiendo un producto diferente, lo que indica una nueva búsqueda.
+2025-11-24 20:22:38 - agent.nodes.classify - INFO - [classify.py:132] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:22:38 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:22:38 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:22:38 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:22:43 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:22:43 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:22:43 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:22:43 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'quiero una fresa condensada\n'}]'
+2025-11-24 20:22:43 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 20:22:44 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:22:44 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 20:22:44 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario está buscando un producto específico ('fresa condensada'), lo que indica una nueva búsqueda a pesar de que ya hay productos mostrados. No está seleccionando ninguno de los productos actuales.
+2025-11-24 20:22:44 - agent.nodes.classify - INFO - [classify.py:132] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:22:44 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:22:44 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:22:44 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:22:50 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:22:50 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:22:50 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:22:50 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'quiero una fresa condensada\n'}]'
+2025-11-24 20:22:50 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 20:22:51 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:22:51 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 20:22:51 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: Aunque hay productos mostrados, el usuario está pidiendo un producto nuevo, no seleccionando uno de los mostrados. Por lo tanto, es una búsqueda de producto.
+2025-11-24 20:22:51 - agent.nodes.classify - INFO - [classify.py:132] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:22:51 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:22:51 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:22:51 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:22:56 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:22:56 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:23:05 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:23:05 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:23:19 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:23:19 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:23:34 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:23:34 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: 'quiero una fresa condensada'
+2025-11-24 20:23:34 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 0 | Paso: idle
+2025-11-24 20:23:36 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:23:36 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 20:23:36 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: No hay productos mostrados, por lo tanto, la intención es buscar 'fresa condensada'.
+2025-11-24 20:23:36 - agent.nodes.classify - INFO - [classify.py:132] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:23:36 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:23:49 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:23:49 - __agent__graph - INFO - [graph.py:83] - Grafo del agente creado exitosamente
+2025-11-24 20:24:06 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:24:06 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: 'quiero una fresa condensada'
+2025-11-24 20:24:06 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 0 | Paso: idle
+2025-11-24 20:24:07 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:24:07 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 20:24:07 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario está buscando un producto y no hay productos mostrados actualmente.
+2025-11-24 20:24:07 - agent.nodes.classify - INFO - [classify.py:132] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:24:07 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:24:07 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:24:07 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:24:13 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:24:13 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:24:13 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:24:13 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: 'quiero una fresa condensada'
+2025-11-24 20:24:13 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 20:24:14 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:24:14 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 20:24:14 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: A pesar de que hay productos mostrados, el usuario está pidiendo un producto diferente, lo que indica una nueva búsqueda.
+2025-11-24 20:24:14 - agent.nodes.classify - INFO - [classify.py:132] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:24:14 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:24:14 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:24:14 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:24:19 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:24:19 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:25:09 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:25:09 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:25:28 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:25:28 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:25:34 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:25:34 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:25:56 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:25:56 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: 'Hola quiero una fresa condensada'
+2025-11-24 20:25:56 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 0 | Paso: idle
+2025-11-24 20:25:58 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:25:58 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 20:25:58 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario está pidiendo 'fresa condensada' y no hay productos mostrados actualmente, por lo tanto, es una búsqueda de producto.
+2025-11-24 20:25:58 - agent.nodes.classify - INFO - [classify.py:132] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:25:58 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:25:58 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:25:58 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:26:04 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:26:04 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:26:55 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:26:55 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: 'quiero el primero'
+2025-11-24 20:26:55 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 20:26:56 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SELECT_PRODUCT (confianza: high)
+2025-11-24 20:26:56 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'primero'
+2025-11-24 20:26:56 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario se refiere a un producto por su posición y hay productos disponibles.
+2025-11-24 20:26:56 - agent.nodes.classify - INFO - [classify.py:144] - → Próximo paso: SELECCIÓN de producto
+2025-11-24 20:26:56 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:26:56 - agent.nodes.select - INFO - [select.py:14] - === INICIANDO SELECCIÓN DE PRODUCTO ===
+2025-11-24 20:26:56 - agent.nodes.select - INFO - [select.py:71] - Producto seleccionado: 1/4 Solar + 1 Fresa Condensada (ID: 112306043)
+2025-11-24 20:27:38 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:27:38 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: 'si, confirmo'
+2025-11-24 20:27:38 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 20:27:39 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: CONFIRM_ORDER (confianza: high)
+2025-11-24 20:27:39 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'confirmación del pedido'
+2025-11-24 20:27:39 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario confirma el pedido después de haber seleccionado un producto.
+2025-11-24 20:27:39 - agent.nodes.classify - INFO - [classify.py:156] - → Próximo paso: CONFIRMACIÓN de pedido
+2025-11-24 20:27:39 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:27:39 - agent.nodes.confirm - INFO - [confirm.py:12] - === INICIANDO CONFIRMACIÓN DE PEDIDO ===
+2025-11-24 20:27:39 - agent.nodes.confirm - INFO - [confirm.py:27] - Producto a ordenar: ID=112306043, Precio=49.0, Cantidad=1
+2025-11-24 20:27:40 - agent.nodes.confirm - INFO - [confirm.py:49] - Costos calculados - Subtotal: 49.0, Envío: 6.0, Total: 55.0
+2025-11-24 20:27:40 - agent.nodes.confirm - ERROR - [confirm.py:92] - Error de API: Error inesperado creando orden: 'Settings' object has no attribute 'TURBOX_VENDOR_ID'
+2025-11-24 20:36:29 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:36:29 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:36:58 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:36:58 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:37:16 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:37:16 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:37:52 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:37:52 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'Hola quiero una fresa condensada\n'}]'
+2025-11-24 20:37:52 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 0 | Paso: idle
+2025-11-24 20:37:54 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:37:54 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 20:37:54 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario está pidiendo 'fresa condensada' y no hay productos mostrados, por lo tanto es una búsqueda.
+2025-11-24 20:37:54 - agent.nodes.classify - INFO - [classify.py:132] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:37:54 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:37:54 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:37:54 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:38:00 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:38:00 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:38:11 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:38:11 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'quiero esa la primera\n'}]'
+2025-11-24 20:38:11 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 20:38:12 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SELECT_PRODUCT (confianza: high)
+2025-11-24 20:38:12 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'primera'
+2025-11-24 20:38:12 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario se refiere a 'la primera', lo que indica que quiere seleccionar un producto de la lista mostrada.
+2025-11-24 20:38:12 - agent.nodes.classify - INFO - [classify.py:144] - → Próximo paso: SELECCIÓN de producto
+2025-11-24 20:38:12 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:38:12 - agent.nodes.select - INFO - [select.py:14] - === INICIANDO SELECCIÓN DE PRODUCTO ===
+2025-11-24 20:39:16 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:39:16 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:39:29 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:39:29 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:39:50 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:39:50 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:40:07 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:40:07 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'Hola quiero una fresa condensada\n'}]'
+2025-11-24 20:40:07 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 0 | Paso: idle
+2025-11-24 20:40:08 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:40:08 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 20:40:08 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario está pidiendo un producto y no hay productos mostrados previamente.
+2025-11-24 20:40:08 - agent.nodes.classify - INFO - [classify.py:132] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:40:08 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:40:08 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:40:08 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:40:14 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:40:14 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:40:20 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:40:20 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'la primera'}]'
+2025-11-24 20:40:20 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 20:40:21 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SELECT_PRODUCT (confianza: high)
+2025-11-24 20:40:21 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'primera posición'
+2025-11-24 20:40:21 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario se refiere a 'la primera', lo que indica que quiere seleccionar un producto de la lista mostrada.
+2025-11-24 20:40:21 - agent.nodes.classify - INFO - [classify.py:144] - → Próximo paso: SELECCIÓN de producto
+2025-11-24 20:40:21 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:40:21 - agent.nodes.select - INFO - [select.py:14] - === INICIANDO SELECCIÓN DE PRODUCTO ===
+2025-11-24 20:44:59 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:44:59 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:45:15 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:45:15 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:45:24 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:45:24 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:45:38 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:45:38 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'hola quiero una fresa condensada\n'}]'
+2025-11-24 20:45:38 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 0 | Paso: idle
+2025-11-24 20:45:40 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:45:40 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 20:45:40 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario está pidiendo 'fresa condensada' y no hay productos mostrados, por lo tanto es una búsqueda.
+2025-11-24 20:45:40 - agent.nodes.classify - INFO - [classify.py:132] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:45:40 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:45:40 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:45:40 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:45:46 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:45:46 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:45:55 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:45:55 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'la primera\n'}]'
+2025-11-24 20:45:55 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 20:45:56 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SELECT_PRODUCT (confianza: high)
+2025-11-24 20:45:56 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'primera posición'
+2025-11-24 20:45:56 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario se refiere a 'la primera', lo que indica que quiere seleccionar un producto de la lista mostrada. El contexto indica que hay productos disponibles.
+2025-11-24 20:45:56 - agent.nodes.classify - INFO - [classify.py:144] - → Próximo paso: SELECCIÓN de producto
+2025-11-24 20:45:56 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:45:56 - agent.nodes.select - INFO - [select.py:14] - === INICIANDO SELECCIÓN DE PRODUCTO ===
+2025-11-24 20:45:56 - agent.nodes.select - INFO - [select.py:96] - Producto seleccionado: 1/4 Solar + 1 Fresa Condensada (ID: 112306043)
+2025-11-24 20:46:04 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:46:04 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'si '}]'
+2025-11-24 20:46:04 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 20:46:06 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: CONFIRM_ORDER (confianza: high)
+2025-11-24 20:46:06 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'confirmación'
+2025-11-24 20:46:06 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario dice 'si' y hay productos encontrados, lo que sugiere que está confirmando la orden.
+2025-11-24 20:46:06 - agent.nodes.classify - INFO - [classify.py:156] - → Próximo paso: CONFIRMACIÓN de pedido
+2025-11-24 20:46:06 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:46:06 - agent.nodes.confirm - INFO - [confirm.py:12] - === INICIANDO CONFIRMACIÓN DE PEDIDO ===
+2025-11-24 20:46:06 - agent.nodes.confirm - INFO - [confirm.py:27] - Producto a ordenar: ID=112306043, Precio=49.0, Cantidad=1
+2025-11-24 20:46:07 - agent.nodes.confirm - INFO - [confirm.py:49] - Costos calculados - Subtotal: 49.0, Envío: 6.0, Total: 55.0
+2025-11-24 20:46:08 - agent.nodes.confirm - ERROR - [confirm.py:60] - Error creando orden: Lo sentimos, nuestras operaciones de entrega no están disponibles en este momento. Por favor, vuelva más tarde.
+2025-11-24 20:48:16 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:48:16 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:48:36 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:48:36 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:49:31 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:49:31 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:50:47 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:50:47 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:52:02 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:52:02 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:52:36 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:52:36 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:52:51 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:52:51 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:53:09 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:53:09 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'quiero una fresa condensada\n'}]'
+2025-11-24 20:53:09 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 0 | Paso: idle
+2025-11-24 20:53:11 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:53:11 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 20:53:11 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: No hay productos mostrados, por lo que la intención es buscar 'fresa condensada'.
+2025-11-24 20:53:11 - agent.nodes.classify - INFO - [classify.py:132] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:53:11 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:53:11 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:53:11 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:53:17 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:53:17 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:53:23 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:53:23 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'la primera'}]'
+2025-11-24 20:53:23 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 20:53:24 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SELECT_PRODUCT (confianza: high)
+2025-11-24 20:53:24 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'primera posición'
+2025-11-24 20:53:24 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario se refiere a 'la primera', lo que indica que quiere seleccionar un producto de la lista ya mostrada.
+2025-11-24 20:53:24 - agent.nodes.classify - INFO - [classify.py:144] - → Próximo paso: SELECCIÓN de producto
+2025-11-24 20:53:24 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:53:24 - agent.nodes.select - INFO - [select.py:14] - === INICIANDO SELECCIÓN DE PRODUCTO ===
+2025-11-24 20:53:24 - agent.nodes.select - INFO - [select.py:96] - Producto seleccionado: 1/4 Solar + 1 Fresa Condensada (ID: 112306043)
+2025-11-24 20:53:29 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:53:29 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'si'}]'
+2025-11-24 20:53:29 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 20:53:30 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: CONFIRM_ORDER (confianza: high)
+2025-11-24 20:53:30 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'confirmación'
+2025-11-24 20:53:30 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario dice 'si' y hay productos mostrados, por lo tanto, confirma la orden.
+2025-11-24 20:53:30 - agent.nodes.classify - INFO - [classify.py:156] - → Próximo paso: CONFIRMACIÓN de pedido
+2025-11-24 20:53:30 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:53:30 - agent.nodes.confirm - INFO - [confirm.py:12] - === INICIANDO CONFIRMACIÓN DE PEDIDO ===
+2025-11-24 20:53:30 - agent.nodes.confirm - INFO - [confirm.py:27] - Producto a ordenar: ID=112306043, Precio=49.0, Cantidad=1
+2025-11-24 20:53:31 - agent.nodes.confirm - INFO - [confirm.py:49] - Costos calculados - Subtotal: 49.0, Envío: 6.0, Total: 55.0
+2025-11-24 20:53:31 - agent.nodes.confirm - ERROR - [confirm.py:92] - Error de API: Error inesperado creando orden: 1 validation error for CreateOrderRequest
+amount
+  Input should be a valid string [type=string_type, input_value=55.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+2025-11-24 20:54:39 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:54:39 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:56:39 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:56:39 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:56:56 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:56:56 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:57:21 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:57:21 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:57:27 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:57:27 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:57:38 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:57:38 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:57:55 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:57:55 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'Hola quiero una fresa condensada'}]'
+2025-11-24 20:57:55 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 0 | Paso: idle
+2025-11-24 20:57:57 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:57:57 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 20:57:57 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario está pidiendo 'fresa condensada' y no hay productos mostrados actualmente, por lo tanto es una búsqueda de producto.
+2025-11-24 20:57:57 - agent.nodes.classify - INFO - [classify.py:132] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:57:57 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:57:57 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:57:57 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:58:03 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:58:03 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:58:08 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:58:08 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'la primera'}]'
+2025-11-24 20:58:08 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 20:58:09 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SELECT_PRODUCT (confianza: high)
+2025-11-24 20:58:09 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'primera posición'
+2025-11-24 20:58:09 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario se refiere a 'la primera', lo que indica que quiere seleccionar un producto de la lista mostrada. El contexto indica que hay productos disponibles.
+2025-11-24 20:58:09 - agent.nodes.classify - INFO - [classify.py:144] - → Próximo paso: SELECCIÓN de producto
+2025-11-24 20:58:09 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:58:09 - agent.nodes.select - INFO - [select.py:14] - === INICIANDO SELECCIÓN DE PRODUCTO ===
+2025-11-24 20:58:09 - agent.nodes.select - INFO - [select.py:96] - Producto seleccionado: 1/4 Solar + 1 Fresa Condensada (ID: 112306043)
+2025-11-24 20:58:17 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:58:17 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'si'}]'
+2025-11-24 20:58:17 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 20:58:18 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: CONFIRM_ORDER (confianza: high)
+2025-11-24 20:58:18 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'confirmación'
+2025-11-24 20:58:18 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario responde 'si' en un contexto donde se espera confirmación de pedido.
+2025-11-24 20:58:18 - agent.nodes.classify - INFO - [classify.py:156] - → Próximo paso: CONFIRMACIÓN de pedido
+2025-11-24 20:58:18 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:58:18 - agent.nodes.confirm - INFO - [confirm.py:12] - === INICIANDO CONFIRMACIÓN DE PEDIDO ===
+2025-11-24 20:58:18 - agent.nodes.confirm - INFO - [confirm.py:27] - Producto a ordenar: ID=112306043, Precio=49.0, Cantidad=1
+2025-11-24 20:58:20 - agent.nodes.confirm - INFO - [confirm.py:49] - Costos calculados - Subtotal: 49.0, Envío: 6.0, Total: 55.0
+2025-11-24 20:58:21 - agent.nodes.confirm - ERROR - [confirm.py:60] - Error creando orden: Lo sentimos, nuestras operaciones de entrega no están disponibles en este momento. Por favor, vuelva más tarde.
+2025-11-24 20:59:02 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:59:02 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:59:33 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 20:59:33 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 20:59:42 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:59:42 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'quiero una fresa condensada'}]'
+2025-11-24 20:59:42 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 0 | Paso: idle
+2025-11-24 20:59:44 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 20:59:44 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 20:59:44 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario está pidiendo un producto y no hay productos mostrados actualmente.
+2025-11-24 20:59:44 - agent.nodes.classify - INFO - [classify.py:132] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 20:59:44 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:59:44 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 20:59:44 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 20:59:50 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 20:59:50 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 20:59:54 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 20:59:54 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'la primera'}]'
+2025-11-24 20:59:54 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 20:59:56 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SELECT_PRODUCT (confianza: high)
+2025-11-24 20:59:56 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'primera posición'
+2025-11-24 20:59:56 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario se refiere a 'la primera', lo que indica que quiere seleccionar un producto de la lista mostrada.
+2025-11-24 20:59:56 - agent.nodes.classify - INFO - [classify.py:144] - → Próximo paso: SELECCIÓN de producto
+2025-11-24 20:59:56 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 20:59:56 - agent.nodes.select - INFO - [select.py:14] - === INICIANDO SELECCIÓN DE PRODUCTO ===
+2025-11-24 20:59:56 - agent.nodes.select - INFO - [select.py:96] - Producto seleccionado: 1/4 Solar + 1 Fresa Condensada (ID: 112306043)
+2025-11-24 21:00:00 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 21:00:00 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'si'}]'
+2025-11-24 21:00:00 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 21:00:01 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: CONFIRM_ORDER (confianza: high)
+2025-11-24 21:00:01 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'confirmación'
+2025-11-24 21:00:01 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario dice 'si' y hay productos mostrados, por lo que asumo que quiere confirmar la orden.
+2025-11-24 21:00:01 - agent.nodes.classify - INFO - [classify.py:156] - → Próximo paso: CONFIRMACIÓN de pedido
+2025-11-24 21:00:01 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 21:00:02 - agent.nodes.confirm - INFO - [confirm.py:12] - === INICIANDO CONFIRMACIÓN DE PEDIDO ===
+2025-11-24 21:00:02 - agent.nodes.confirm - INFO - [confirm.py:27] - Producto a ordenar: ID=112306043, Precio=49.0, Cantidad=1
+2025-11-24 21:00:03 - agent.nodes.confirm - INFO - [confirm.py:49] - Costos calculados - Subtotal: 49.0, Envío: 6.0, Total: 55.0
+2025-11-24 21:00:04 - agent.nodes.confirm - ERROR - [confirm.py:60] - Error creando orden: Lo sentimos, nuestras operaciones de entrega no están disponibles en este momento. Por favor, vuelva más tarde.
+2025-11-24 21:01:58 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 21:01:58 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 21:02:14 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 21:02:14 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 21:02:33 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 21:02:33 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 21:02:38 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 21:02:38 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 21:02:52 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 21:02:52 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 21:03:06 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 21:03:06 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 21:03:24 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 21:03:24 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'quiero una fresa condensada'}]'
+2025-11-24 21:03:24 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 0 | Paso: idle
+2025-11-24 21:03:27 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 21:03:27 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 21:03:27 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario está pidiendo un producto y no hay productos mostrados actualmente.
+2025-11-24 21:03:27 - agent.nodes.classify - INFO - [classify.py:132] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 21:03:27 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 21:03:27 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 21:03:27 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 21:03:32 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 21:03:32 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 21:03:38 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 21:03:38 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'la primera'}]'
+2025-11-24 21:03:38 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 21:03:39 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SELECT_PRODUCT (confianza: high)
+2025-11-24 21:03:39 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'primera posición'
+2025-11-24 21:03:39 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario se refiere a 'la primera', lo que indica que está seleccionando un producto de la lista mostrada.
+2025-11-24 21:03:39 - agent.nodes.classify - INFO - [classify.py:144] - → Próximo paso: SELECCIÓN de producto
+2025-11-24 21:03:39 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 21:03:39 - agent.nodes.select - INFO - [select.py:14] - === INICIANDO SELECCIÓN DE PRODUCTO ===
+2025-11-24 21:03:39 - agent.nodes.select - INFO - [select.py:96] - Producto seleccionado: 1/4 Solar + 1 Fresa Condensada (ID: 112306043)
+2025-11-24 21:03:46 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 21:03:46 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'si'}]'
+2025-11-24 21:03:46 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 21:03:47 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: CONFIRM_ORDER (confianza: high)
+2025-11-24 21:03:47 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'confirmación'
+2025-11-24 21:03:47 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario dice 'si' y hay productos mostrados, por lo tanto confirma la orden.
+2025-11-24 21:03:47 - agent.nodes.classify - INFO - [classify.py:156] - → Próximo paso: CONFIRMACIÓN de pedido
+2025-11-24 21:03:47 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 21:03:47 - agent.nodes.confirm - INFO - [confirm.py:12] - === INICIANDO CONFIRMACIÓN DE PEDIDO ===
+2025-11-24 21:03:47 - agent.nodes.confirm - INFO - [confirm.py:27] - Producto a ordenar: ID=112306043, Precio=49.0, Cantidad=1
+2025-11-24 21:03:48 - agent.nodes.confirm - INFO - [confirm.py:49] - Costos calculados - Subtotal: 49.0, Envío: 6.0, Total: 55.0
+2025-11-24 21:03:49 - agent.nodes.confirm - ERROR - [confirm.py:60] - Error creando orden: Lo sentimos, nuestras operaciones de entrega no están disponibles en este momento. Por favor, vuelva más tarde.
+2025-11-24 21:05:09 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 21:05:09 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 21:05:52 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 21:05:52 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 21:06:04 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 21:06:04 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'quiero una fresa condensada\n'}]'
+2025-11-24 21:06:04 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 0 | Paso: idle
+2025-11-24 21:06:06 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 21:06:06 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 21:06:06 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario está pidiendo un producto y no hay productos mostrados actualmente.
+2025-11-24 21:06:06 - agent.nodes.classify - INFO - [classify.py:132] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 21:06:06 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 21:06:06 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 21:06:06 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 21:06:11 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 21:06:11 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 21:06:18 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 21:06:18 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'la primera'}]'
+2025-11-24 21:06:18 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 21:06:19 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SELECT_PRODUCT (confianza: high)
+2025-11-24 21:06:19 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'primera posición'
+2025-11-24 21:06:19 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario se refiere a 'la primera', lo que indica que quiere seleccionar un producto de la lista mostrada.
+2025-11-24 21:06:19 - agent.nodes.classify - INFO - [classify.py:144] - → Próximo paso: SELECCIÓN de producto
+2025-11-24 21:06:19 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 21:06:19 - agent.nodes.select - INFO - [select.py:14] - === INICIANDO SELECCIÓN DE PRODUCTO ===
+2025-11-24 21:06:19 - agent.nodes.select - INFO - [select.py:96] - Producto seleccionado: 1/4 Solar + 1 Fresa Condensada (ID: 112306043)
+2025-11-24 21:06:23 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 21:06:23 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'si'}]'
+2025-11-24 21:06:23 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 21:06:24 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: CONFIRM_ORDER (confianza: high)
+2025-11-24 21:06:24 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'confirmación'
+2025-11-24 21:06:24 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario dice 'si' y hay productos mostrados, por lo tanto confirma la orden.
+2025-11-24 21:06:24 - agent.nodes.classify - INFO - [classify.py:156] - → Próximo paso: CONFIRMACIÓN de pedido
+2025-11-24 21:06:24 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 21:06:24 - agent.nodes.confirm - INFO - [confirm.py:12] - === INICIANDO CONFIRMACIÓN DE PEDIDO ===
+2025-11-24 21:06:24 - agent.nodes.confirm - INFO - [confirm.py:27] - Producto a ordenar: ID=112306043, Precio=49.0, Cantidad=1
+2025-11-24 21:06:26 - agent.nodes.confirm - INFO - [confirm.py:49] - Costos calculados - Subtotal: 49.0, Envío: 6.0, Total: 55.0
+2025-11-24 21:06:27 - agent.nodes.confirm - ERROR - [confirm.py:60] - Error creando orden: Lo sentimos, nuestras operaciones de entrega no están disponibles en este momento. Por favor, vuelva más tarde.
+2025-11-24 21:07:02 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 21:07:02 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 21:08:24 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 21:08:24 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 21:08:30 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 21:08:30 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 21:08:54 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 21:08:54 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'quiero una fresa condensada\n\n'}]'
+2025-11-24 21:08:54 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 0 | Paso: idle
+2025-11-24 21:08:56 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 21:08:56 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 21:08:56 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario está pidiendo un producto específico y no hay productos mostrados actualmente, por lo que es una búsqueda.
+2025-11-24 21:08:56 - agent.nodes.classify - INFO - [classify.py:132] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 21:08:56 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 21:08:56 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 21:08:56 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 21:09:02 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 21:09:02 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 21:09:12 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 21:09:12 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'la primera\n'}]'
+2025-11-24 21:09:12 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 21:09:13 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SELECT_PRODUCT (confianza: high)
+2025-11-24 21:09:13 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'primera'
+2025-11-24 21:09:13 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario se refiere a 'la primera', lo cual indica que quiere seleccionar un producto de la lista mostrada. El contexto indica que hay productos disponibles (products_count > 0).
+2025-11-24 21:09:13 - agent.nodes.classify - INFO - [classify.py:144] - → Próximo paso: SELECCIÓN de producto
+2025-11-24 21:09:13 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 21:09:13 - agent.nodes.select - INFO - [select.py:14] - === INICIANDO SELECCIÓN DE PRODUCTO ===
+2025-11-24 21:09:13 - agent.nodes.select - INFO - [select.py:96] - Producto seleccionado: 1/4 Solar + 1 Fresa Condensada (ID: 112306043)
+2025-11-24 21:09:17 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 21:09:17 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'si'}]'
+2025-11-24 21:09:17 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 21:09:18 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: CONFIRM_ORDER (confianza: high)
+2025-11-24 21:09:18 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'confirmación'
+2025-11-24 21:09:18 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario responde 'si' en un contexto donde hay productos mostrados, lo que indica que quiere confirmar la orden.
+2025-11-24 21:09:18 - agent.nodes.classify - INFO - [classify.py:156] - → Próximo paso: CONFIRMACIÓN de pedido
+2025-11-24 21:09:18 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 21:09:18 - agent.nodes.confirm - INFO - [confirm.py:12] - === INICIANDO CONFIRMACIÓN DE PEDIDO ===
+2025-11-24 21:09:18 - agent.nodes.confirm - INFO - [confirm.py:27] - Producto a ordenar: ID=112306043, Precio=49.0, Cantidad=1
+2025-11-24 21:09:20 - agent.nodes.confirm - INFO - [confirm.py:49] - Costos calculados - Subtotal: 49.0, Envío: 6.0, Total: 55.0
+2025-11-24 21:09:21 - agent.nodes.confirm - ERROR - [confirm.py:60] - Error creando orden: Lo sentimos, nuestras operaciones de entrega no están disponibles en este momento. Por favor, vuelva más tarde.
+2025-11-24 21:12:54 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 21:12:54 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 21:14:33 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 21:14:33 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 21:14:41 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-24 21:14:41 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
+2025-11-24 21:14:52 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 21:14:52 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'quiero una fresa condensada'}]'
+2025-11-24 21:14:52 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 0 | Paso: idle
+2025-11-24 21:14:53 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SEARCH_PRODUCT (confianza: high)
+2025-11-24 21:14:53 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'fresa condensada'
+2025-11-24 21:14:53 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario está pidiendo un producto y no hay productos mostrados previamente.
+2025-11-24 21:14:53 - agent.nodes.classify - INFO - [classify.py:132] - → Próximo paso: BÚSQUEDA de 'fresa condensada'
+2025-11-24 21:14:53 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 21:14:53 - agent.nodes.search - INFO - [search.py:14] - === INICIANDO BÚSQUEDA DE PRODUCTOS EN MONGODB ===
+2025-11-24 21:14:53 - agent.nodes.search - INFO - [search.py:27] - Query de búsqueda: 'fresa condensada'
+2025-11-24 21:14:59 - agent.nodes.search - INFO - [search.py:52] - ✅ Encontrados 1 productos
+2025-11-24 21:14:59 - agent.nodes.search - INFO - [search.py:97] - === BÚSQUEDA DE PRODUCTOS COMPLETADA ===
+
+2025-11-24 21:15:07 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 21:15:07 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'la primera'}]'
+2025-11-24 21:15:07 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 21:15:09 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: SELECT_PRODUCT (confianza: high)
+2025-11-24 21:15:09 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'primera posición'
+2025-11-24 21:15:09 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario se refiere a 'la primera', lo que indica que quiere seleccionar un producto de la lista mostrada.
+2025-11-24 21:15:09 - agent.nodes.classify - INFO - [classify.py:144] - → Próximo paso: SELECCIÓN de producto
+2025-11-24 21:15:09 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 21:15:09 - agent.nodes.select - INFO - [select.py:14] - === INICIANDO SELECCIÓN DE PRODUCTO ===
+2025-11-24 21:15:09 - agent.nodes.select - INFO - [select.py:96] - Producto seleccionado: 1/4 Solar + 1 Fresa Condensada (ID: 112306043)
+2025-11-24 21:15:14 - agent.nodes.classify - INFO - [classify.py:44] - === INICIANDO CLASIFICACIÓN DE INTENCIÓN ===
+2025-11-24 21:15:14 - agent.nodes.classify - INFO - [classify.py:66] - 📝 Último mensaje HUMANO: '[{'type': 'text', 'text': 'si'}]'
+2025-11-24 21:15:14 - agent.nodes.classify - INFO - [classify.py:72] - Contexto - Productos encontrados: 1 | Paso: idle
+2025-11-24 21:15:15 - agent.nodes.classify - INFO - [classify.py:107] - ✅ Intención clasificada: CONFIRM_ORDER (confianza: high)
+2025-11-24 21:15:15 - agent.nodes.classify - INFO - [classify.py:111] - 📝 Datos extraídos: 'confirmación'
+2025-11-24 21:15:15 - agent.nodes.classify - INFO - [classify.py:112] - 💭 Razonamiento: El usuario dice 'si' y hay productos seleccionables, por lo tanto confirma la orden.
+2025-11-24 21:15:15 - agent.nodes.classify - INFO - [classify.py:156] - → Próximo paso: CONFIRMACIÓN de pedido
+2025-11-24 21:15:15 - agent.nodes.classify - INFO - [classify.py:166] - === CLASIFICACIÓN COMPLETADA ===
+
+2025-11-24 21:15:15 - agent.nodes.confirm - INFO - [confirm.py:12] - === INICIANDO CONFIRMACIÓN DE PEDIDO ===
+2025-11-24 21:15:15 - agent.nodes.confirm - INFO - [confirm.py:27] - Producto a ordenar: ID=112306043, Precio=49.0, Cantidad=1
+2025-11-24 21:15:16 - agent.nodes.confirm - INFO - [confirm.py:49] - Costos calculados - Subtotal: 49.0, Envío: 6.0, Total: 55.0
+2025-11-24 21:15:18 - agent.nodes.confirm - INFO - [confirm.py:69] - Orden creada exitosamente con Job ID: 27415378
+2025-11-25 07:16:41 - __agent__graph - INFO - [graph.py:46] - Creando grafo del agente...
+2025-11-25 07:16:41 - __agent__graph - INFO - [graph.py:80] - Grafo del agente creado exitosamente
